@@ -5,3 +5,6 @@ base/*
 /com/perkins/base/*
 env
 /.env
+local_chroma_db/*
+/com/perkins/lc/local_chroma_db/
+/package-lock.json
